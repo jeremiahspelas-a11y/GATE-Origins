@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checkpoint": "recovery-0002",
+  "checkpoint": "research-0003",
   "as_of": "2026-12-15",
   "records": [
     {
@@ -156,12 +156,13 @@
       "id": "014",
       "name": "Pat Price",
       "kind": "main",
-      "previous_status": "reported complete",
+      "previous_status": "conflicting prior reports; original completion unverified",
       "recovery_status": "partial notes",
       "full_dossier_recovered": false,
       "primary_sources_verified": false,
       "notes": [
-        "Previously cited Targ/Puthoff, Nature 251 (1974), pp. 602–607, and CIA-RDP96-00787R000500360001-9. Exact original article title not recovered."
+        "Previously cited Targ/Puthoff, Nature 251 (1974), pp. 602–607, and CIA-RDP96-00787R000500360001-9. Exact original article title not recovered.",
+        "Bibliographic correction verified against PubMed PMID 4423858 and Nature DOI 10.1038/251602a0: Targ and Puthoff, Information transmission under conditions of sensory shielding, 18 Oct 1974, Nature 251(5476), 602–607."
       ],
       "provenance": "Prior conversation retrieval, 2026-12-15; summary or user prompt, not full transcript."
     },
@@ -237,15 +238,17 @@
       "full_dossier_recovered": false,
       "primary_sources_verified": false,
       "notes": [
-        "Prior assistant summary reported COMPLETE for supplemental 014-F Elias Ashmole. Original dossier text and citations not recovered."
+        "Prior assistant summary reported COMPLETE for supplemental 014-F Elias Ashmole. Original dossier text and citations not recovered.",
+        "Recovered exact marker from prior assistant output: GATE-ORIGINS-014-F — COMPLETE (initial documentary investigation). Full original text remains missing."
       ],
       "provenance": "Prior conversation retrieval, 2026-12-15; summary or user prompt, not full transcript."
     }
   ],
   "next_candidate": {
-    "name": "Kenneth Kress",
+    "name": "Kenneth A. Kress",
     "original_sequence_position": null,
-    "status": "proposed only; do not assign ID until original register verified"
+    "status": "initial documentary investigation complete; provisional candidate only",
+    "dossier": "dossiers/candidates/kenneth-a-kress.md"
   },
   "source_chat": {
     "title": "Connecting Esoteric Investigations",
@@ -255,10 +258,57 @@
   },
   "conflicts": [
     "Prior assistant statements disagree about whether 013 was included in the earlier completion range; later retrieval explicitly lists 013 Russell Targ and reports 001–014 complete. No original completion markers independently recovered except the reported 014-F marker.",
-    "014-B identity and status unknown; 004 identity unknown."
+    "014-B identity and status unknown; 004 identity unknown.",
+    "Retrieved prior assistant output at 21:12 UTC reported 014-A complete but main 014 unfinished. This conflicts with later summaries. Original 014 completion is unresolved."
   ],
   "limitations": [
     "No full dossier text or original citations independently verified.",
     "Public snapshot reconstructed from recovery-0001; not a byte-identical copy. Shared conversation URL omitted."
+  ],
+  "candidate_queue": [
+    {
+      "name": "Beverly Humphrey",
+      "original_sequence_position": null,
+      "status": "previously mentioned lead; identity/sequence not independently confirmed"
+    },
+    {
+      "name": "Mel Riley",
+      "original_sequence_position": null,
+      "status": "previously mentioned lead; identity/sequence not independently confirmed"
+    },
+    {
+      "name": "Bill Ray",
+      "original_sequence_position": null,
+      "status": "previously mentioned lead; identity/sequence not independently confirmed"
+    },
+    {
+      "name": "Charlene Cavanaugh",
+      "original_sequence_position": null,
+      "status": "previously mentioned lead; identity/sequence not independently confirmed"
+    },
+    {
+      "name": "Paul H. Smith",
+      "original_sequence_position": null,
+      "status": "previously mentioned lead; identity/sequence not independently confirmed"
+    }
+  ],
+  "supplemental_candidates": [
+    "William Backhouse",
+    "Robert Fludd"
+  ],
+  "candidate_investigations": [
+    {
+      "id": "C-KRESS",
+      "name": "Kenneth A. Kress",
+      "kind": "candidate",
+      "status": "initial documentary investigation complete",
+      "primary_sources_reviewed": true,
+      "original_sequence_position": null,
+      "full_dossier_recovered": false,
+      "notes": [
+        "1977 first-person CIA historical review, MORI 130822; later AIR draft evaluation and CIA institutional retrospective reviewed. The investigation is new, not recovered original text."
+      ],
+      "path": "dossiers/candidates/kenneth-a-kress.md"
+    }
   ]
 }

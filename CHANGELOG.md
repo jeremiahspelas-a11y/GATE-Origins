@@ -5,3 +5,6 @@ Recovered 18 of 20 subject identities and limited citation leads from prior conv
 
 ## 2026-12-15 — recovery-0002
 Owner authorized public repository. Reconstructed the archive content for publication, omitted the conversation-sharing URL, updated publication instructions and dashboard checkpoint, and regenerated the integrity manifest. Original local ZIP is not byte-identical to this public snapshot. No new historical findings claimed.
+
+## 2026-12-15 — research-0003
+Recovered exact reported 014-F marker, conflicting 014 completion status and provisional candidate queue. Completed new initial documentary investigation C-KRESS using participant account and later evaluation; verified 1974 Nature bibliography. No original numbering invented. Updated dashboard, sources, chronology, connections, evidence and handoff.

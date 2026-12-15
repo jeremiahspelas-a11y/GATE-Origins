@@ -13,3 +13,6 @@ Original conversation: Connecting Esoteric Investigations. Follow-up: Continue A
 - Conduct the next extensive GATE Origins supplemental investigation into John Dee and Edward Kelley. Investigate Original Elizabethan spiritual diaries, scrying instruments, angelic communications, mathematics and royal intelligence relationships. Use original historical documents, preserve the cumulative researcher register and finish with an explicit completion marker.
 
 The four-base historical-origins request may correspond to 014-B, but its exact original ID and dossier status are not recovered. Do not assign it without confirmation.
+
+## Additional retrieval, checkpoint 0003
+Prior assistant output reported exact 014-F marker: GATE-ORIGINS-014-F — COMPLETE (initial documentary investigation). Prior 21:12 UTC output reported 014-A completed while main 014 remained unfinished, conflicting with later summaries; preserve uncertainty. Other mentioned leads: Kenneth A. Kress, Beverly Humphrey, Mel Riley, Bill Ray, Charlene Cavanaugh, Paul H. Smith. Supplemental candidates: William Backhouse and Robert Fludd. No original full transcript or verified post-014 ordering was recovered.

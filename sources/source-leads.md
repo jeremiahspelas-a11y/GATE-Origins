@@ -18,3 +18,6 @@ Previously cited Targ/Puthoff, Nature 251 (1974), pp. 602–607, and CIA-RDP96-0
 Prior summary reports manuscript dates, Project 8200 sessions, Gateway/Skip Atwater overlap, Rice archive lead, and unresolved authentication/corroboration. No exact dates or findings recovered; these are investigation topics, not established relationships.
 
 Previously supplied URL for DIA document (not opened): https://info.publicintelligence.net/DIA-AdvancedSpacePropulsion.pdf
+
+## Checkpoint 0003 — source review
+See [C-KRESS source register](../dossiers/candidates/kenneth-a-kress.md#source-register) for K1–K4, including scan provenance, limitations and original reference leads. The 1974 Nature citation title and volume are now verified bibliographic metadata; previous leads remain unverified unless stated otherwise.
