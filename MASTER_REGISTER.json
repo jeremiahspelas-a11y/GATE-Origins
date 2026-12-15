@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checkpoint": "research-0003",
+  "checkpoint": "research-0004",
   "as_of": "2026-12-15",
   "records": [
     {
@@ -162,7 +162,8 @@
       "primary_sources_verified": false,
       "notes": [
         "Previously cited Targ/Puthoff, Nature 251 (1974), pp. 602–607, and CIA-RDP96-00787R000500360001-9. Exact original article title not recovered.",
-        "Bibliographic correction verified against PubMed PMID 4423858 and Nature DOI 10.1038/251602a0: Targ and Puthoff, Information transmission under conditions of sensory shielding, 18 Oct 1974, Nature 251(5476), 602–607."
+        "Bibliographic correction verified against PubMed PMID 4423858 and Nature DOI 10.1038/251602a0: Targ and Puthoff, Information transmission under conditions of sensory shielding, 18 Oct 1974, Nature 251(5476), 602–607.",
+        "Checkpoint 004: CIA memorandum ORD-0733-86, 16 July 1986, documents Humphrey/DIA effort to recover Price records and identifies a negative 1976 Los Alamos assessment. Original records and assessment remain to be retrieved; memo reports Price death in 1977, not independently authenticated. See C-HUMPHREY."
       ],
       "provenance": "Prior conversation retrieval, 2026-12-15; summary or user prompt, not full transcript."
     },
@@ -245,10 +246,9 @@
     }
   ],
   "next_candidate": {
-    "name": "Kenneth A. Kress",
+    "name": "Mel Riley",
     "original_sequence_position": null,
-    "status": "initial documentary investigation complete; provisional candidate only",
-    "dossier": "dossiers/candidates/kenneth-a-kress.md"
+    "status": "provisional next candidate; identity and original ordering require verification"
   },
   "source_chat": {
     "title": "Connecting Esoteric Investigations",
@@ -267,9 +267,10 @@
   ],
   "candidate_queue": [
     {
-      "name": "Beverly Humphrey",
+      "name": "Beverly S. Humphrey",
       "original_sequence_position": null,
-      "status": "previously mentioned lead; identity/sequence not independently confirmed"
+      "status": "professional identity authenticated; initial documentary investigation complete",
+      "dossier": "dossiers/candidates/beverly-s-humphrey.md"
     },
     {
       "name": "Mel Riley",
@@ -309,6 +310,19 @@
         "1977 first-person CIA historical review, MORI 130822; later AIR draft evaluation and CIA institutional retrospective reviewed. The investigation is new, not recovered original text."
       ],
       "path": "dossiers/candidates/kenneth-a-kress.md"
+    },
+    {
+      "id": "C-HUMPHREY",
+      "name": "Beverly S. Humphrey",
+      "kind": "candidate",
+      "status": "initial documentary investigation complete",
+      "primary_sources_reviewed": true,
+      "original_sequence_position": null,
+      "full_dossier_recovered": false,
+      "notes": [
+        "Professional identity confirmed by SAIC resume, 1980 military memo, 1983 DIA survey and 1986 CIA memo. Direct Pat Price records-reanalysis connection; no documented direct GATE school connection."
+      ],
+      "path": "dossiers/candidates/beverly-s-humphrey.md"
     }
   ]
 }
