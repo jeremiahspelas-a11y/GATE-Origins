@@ -1,0 +1,7 @@
+# Changelog
+
+## 2026-12-15 — recovery-0001
+Recovered 18 of 20 subject identities and limited citation leads from prior conversation retrieval. Preserved 20 numbered slots, including gaps 004 and 014-B. Added local dashboard, handoff, source-lead index, and per-slot recovery notes. No original full dossiers or independently verified primary documents recovered. GitHub repository creation unavailable at that point.
+
+## 2026-12-15 — recovery-0002
+Owner authorized public repository. Reconstructed the archive content for publication, omitted the conversation-sharing URL, updated publication instructions and dashboard checkpoint, and regenerated the integrity manifest. Original local ZIP is not byte-identical to this public snapshot. No new historical findings claimed.

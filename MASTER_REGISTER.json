@@ -1,0 +1,264 @@
+{
+  "schema_version": 1,
+  "checkpoint": "recovery-0002",
+  "as_of": "2026-12-15",
+  "records": [
+    {
+      "id": "001",
+      "name": "Ingo Swann",
+      "kind": "main",
+      "previous_status": "reported complete",
+      "recovery_status": "partial notes",
+      "full_dossier_recovered": false,
+      "primary_sources_verified": false,
+      "notes": [
+        "Previously cited: Remote Viewing: The Real Story; Scientological Techniques: A Modern Paradigm for the Exploration of Consciousness and Psychic Integration (reported 1973); University of West Georgia papers, Box 96. Titles and archive locator recovered from prior-chat summary, not checked against originals."
+      ],
+      "provenance": "Prior conversation retrieval, 2026-12-15; summary or user prompt, not full transcript."
+    },
+    {
+      "id": "002",
+      "name": "Hal Puthoff",
+      "kind": "main",
+      "previous_status": "reported complete",
+      "recovery_status": "partial notes",
+      "full_dossier_recovered": false,
+      "primary_sources_verified": false,
+      "notes": [
+        "Previously cited: Perceptual Augmentation Techniques; Information Transmission Under Conditions of Sensory Shielding; The New Mental Battlefield: “Beam Me Up, Spock,”; Inertia as a Zero-Point-Field Lorentz Force; DIA-08-1003-015, Advanced Space Propulsion Based on Vacuum (Spacetime Metric) Engineering."
+      ],
+      "provenance": "Prior conversation retrieval, 2026-12-15; summary or user prompt, not full transcript."
+    },
+    {
+      "id": "003",
+      "name": "Robert Evan Ornstein",
+      "kind": "main",
+      "previous_status": "reported complete",
+      "recovery_status": "partial notes",
+      "full_dossier_recovered": false,
+      "primary_sources_verified": false,
+      "notes": [
+        "Previously cited CIA-RDP96-00787R000700100005-1, Perceptual Augmentation Techniques—Progress Report No. 2. Exact relationship to Ornstein needs checking."
+      ],
+      "provenance": "Prior conversation retrieval, 2026-12-15; summary or user prompt, not full transcript."
+    },
+    {
+      "id": "004",
+      "name": null,
+      "kind": "main",
+      "previous_status": "reported complete",
+      "recovery_status": "identity missing",
+      "full_dossier_recovered": false,
+      "primary_sources_verified": false,
+      "notes": [],
+      "provenance": "Prior conversation retrieval, 2026-12-15; summary or user prompt, not full transcript."
+    },
+    {
+      "id": "005",
+      "name": "Ellis Paul Torrance",
+      "kind": "main",
+      "previous_status": "reported complete",
+      "recovery_status": "identity only",
+      "full_dossier_recovered": false,
+      "primary_sources_verified": false,
+      "notes": [],
+      "provenance": "Prior conversation retrieval, 2026-12-15; summary or user prompt, not full transcript."
+    },
+    {
+      "id": "006",
+      "name": "Joe Khatena",
+      "kind": "main",
+      "previous_status": "reported complete",
+      "recovery_status": "identity only",
+      "full_dossier_recovered": false,
+      "primary_sources_verified": false,
+      "notes": [],
+      "provenance": "Prior conversation retrieval, 2026-12-15; summary or user prompt, not full transcript."
+    },
+    {
+      "id": "007",
+      "name": "John Curtis Gowan",
+      "kind": "main",
+      "previous_status": "reported complete",
+      "recovery_status": "identity only",
+      "full_dossier_recovered": false,
+      "primary_sources_verified": false,
+      "notes": [],
+      "provenance": "Prior conversation retrieval, 2026-12-15; summary or user prompt, not full transcript."
+    },
+    {
+      "id": "008",
+      "name": "Stanley Krippner",
+      "kind": "main",
+      "previous_status": "reported complete",
+      "recovery_status": "identity only",
+      "full_dossier_recovered": false,
+      "primary_sources_verified": false,
+      "notes": [],
+      "provenance": "Prior conversation retrieval, 2026-12-15; summary or user prompt, not full transcript."
+    },
+    {
+      "id": "009",
+      "name": "Cecil R. Reynolds",
+      "kind": "main",
+      "previous_status": "reported complete",
+      "recovery_status": "identity only",
+      "full_dossier_recovered": false,
+      "primary_sources_verified": false,
+      "notes": [],
+      "provenance": "Prior conversation retrieval, 2026-12-15; summary or user prompt, not full transcript."
+    },
+    {
+      "id": "010",
+      "name": "Paul F. Brandwein",
+      "kind": "main",
+      "previous_status": "reported complete",
+      "recovery_status": "identity only",
+      "full_dossier_recovered": false,
+      "primary_sources_verified": false,
+      "notes": [],
+      "provenance": "Prior conversation retrieval, 2026-12-15; summary or user prompt, not full transcript."
+    },
+    {
+      "id": "011",
+      "name": "Charles T. Tart",
+      "kind": "main",
+      "previous_status": "reported complete",
+      "recovery_status": "identity only",
+      "full_dossier_recovered": false,
+      "primary_sources_verified": false,
+      "notes": [],
+      "provenance": "Prior conversation retrieval, 2026-12-15; summary or user prompt, not full transcript."
+    },
+    {
+      "id": "012",
+      "name": "Bert F. Cunnington",
+      "kind": "main",
+      "previous_status": "reported complete",
+      "recovery_status": "identity only",
+      "full_dossier_recovered": false,
+      "primary_sources_verified": false,
+      "notes": [],
+      "provenance": "Prior conversation retrieval, 2026-12-15; summary or user prompt, not full transcript."
+    },
+    {
+      "id": "013",
+      "name": "Russell Targ",
+      "kind": "main",
+      "previous_status": "reported complete",
+      "recovery_status": "identity only",
+      "full_dossier_recovered": false,
+      "primary_sources_verified": false,
+      "notes": [],
+      "provenance": "Prior conversation retrieval, 2026-12-15; summary or user prompt, not full transcript."
+    },
+    {
+      "id": "014",
+      "name": "Pat Price",
+      "kind": "main",
+      "previous_status": "reported complete",
+      "recovery_status": "partial notes",
+      "full_dossier_recovered": false,
+      "primary_sources_verified": false,
+      "notes": [
+        "Previously cited Targ/Puthoff, Nature 251 (1974), pp. 602–607, and CIA-RDP96-00787R000500360001-9. Exact original article title not recovered."
+      ],
+      "provenance": "Prior conversation retrieval, 2026-12-15; summary or user prompt, not full transcript."
+    },
+    {
+      "id": "014-A",
+      "name": "Pat Price — four underground bases and Project 8200",
+      "kind": "supplement",
+      "previous_status": "reported complete",
+      "recovery_status": "partial notes",
+      "full_dossier_recovered": false,
+      "primary_sources_verified": false,
+      "notes": [
+        "Prior summary reports manuscript dates, Project 8200 sessions, Gateway/Skip Atwater overlap, Rice archive lead, and unresolved authentication/corroboration. No exact dates or findings recovered; these are investigation topics, not established relationships."
+      ],
+      "provenance": "Prior conversation retrieval, 2026-12-15; summary or user prompt, not full transcript."
+    },
+    {
+      "id": "014-B",
+      "name": null,
+      "kind": "supplement",
+      "previous_status": "unknown",
+      "recovery_status": "identity missing",
+      "full_dossier_recovered": false,
+      "primary_sources_verified": false,
+      "notes": [],
+      "provenance": "Prior conversation retrieval, 2026-12-15; summary or user prompt, not full transcript."
+    },
+    {
+      "id": "014-C",
+      "name": "L. Ron Hubbard",
+      "kind": "supplement",
+      "previous_status": "reported complete",
+      "recovery_status": "partial notes",
+      "full_dossier_recovered": false,
+      "primary_sources_verified": false,
+      "notes": [
+        "Original request: Investigate L. Ron Hubbard’s original 1950–1973 exteriorization, remote perception, electronic implants, theta-MEST theory, E-meter technology and consciousness-training publications. Trace documented relationships to Crowley, Parsons, Swann, Puthoff and Price using original historical documents."
+      ],
+      "provenance": "Prior conversation retrieval, 2026-12-15; summary or user prompt, not full transcript."
+    },
+    {
+      "id": "014-D",
+      "name": "John Whiteside “Jack” Parsons",
+      "kind": "supplement",
+      "previous_status": "reported complete",
+      "recovery_status": "partial notes",
+      "full_dossier_recovered": false,
+      "primary_sources_verified": false,
+      "notes": [
+        "Original request: Conduct an extensive GATE Origins supplemental investigation into Jack Parsons. Trace his original magical diaries, correspondence, scientific career and relationship with Hubbard. Investigate primary documents, preserve all earlier findings and finish with an explicit completion marker."
+      ],
+      "provenance": "Prior conversation retrieval, 2026-12-15; summary or user prompt, not full transcript."
+    },
+    {
+      "id": "014-E",
+      "name": "John Dee and Edward Kelley",
+      "kind": "supplement",
+      "previous_status": "reported complete",
+      "recovery_status": "partial notes",
+      "full_dossier_recovered": false,
+      "primary_sources_verified": false,
+      "notes": [
+        "Original request: Conduct the next extensive GATE Origins supplemental investigation into John Dee and Edward Kelley. Investigate Original Elizabethan spiritual diaries, scrying instruments, angelic communications, mathematics and royal intelligence relationships. Use original historical documents, preserve the cumulative researcher register and finish with an explicit completion marker."
+      ],
+      "provenance": "Prior conversation retrieval, 2026-12-15; summary or user prompt, not full transcript."
+    },
+    {
+      "id": "014-F",
+      "name": "Elias Ashmole",
+      "kind": "supplement",
+      "previous_status": "reported complete",
+      "recovery_status": "partial notes",
+      "full_dossier_recovered": false,
+      "primary_sources_verified": false,
+      "notes": [
+        "Prior assistant summary reported COMPLETE for supplemental 014-F Elias Ashmole. Original dossier text and citations not recovered."
+      ],
+      "provenance": "Prior conversation retrieval, 2026-12-15; summary or user prompt, not full transcript."
+    }
+  ],
+  "next_candidate": {
+    "name": "Kenneth Kress",
+    "original_sequence_position": null,
+    "status": "proposed only; do not assign ID until original register verified"
+  },
+  "source_chat": {
+    "title": "Connecting Esoteric Investigations",
+    "shared_url": null,
+    "shared_url_note": "Omitted from public snapshot; retained in original local recovery archive.",
+    "full_transcript_recovered": false
+  },
+  "conflicts": [
+    "Prior assistant statements disagree about whether 013 was included in the earlier completion range; later retrieval explicitly lists 013 Russell Targ and reports 001–014 complete. No original completion markers independently recovered except the reported 014-F marker.",
+    "014-B identity and status unknown; 004 identity unknown."
+  ],
+  "limitations": [
+    "No full dossier text or original citations independently verified.",
+    "Public snapshot reconstructed from recovery-0001; not a byte-identical copy. Shared conversation URL omitted."
+  ]
+}
