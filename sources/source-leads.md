@@ -24,3 +24,6 @@ See [C-KRESS source register](../dossiers/candidates/kenneth-a-kress.md#source-r
 
 ## Checkpoint 004
 [C-HUMPHREY source register](../dossiers/candidates/beverly-s-humphrey.md#source-register): H1–H6 declassified records; H7–H8 Rice finding aids. Original archive documents linked, not copied. Negative Los Alamos 1976 assessment referenced by H4 remains outstanding.
+
+## Checkpoint 005
+See C-RILEY R1–R7 and outstanding original record IDs.

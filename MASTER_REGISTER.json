@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checkpoint": "research-0004",
+  "checkpoint": "research-0005",
   "as_of": "2026-12-15",
   "records": [
     {
@@ -246,9 +246,9 @@
     }
   ],
   "next_candidate": {
-    "name": "Mel Riley",
+    "name": "Bill Ray",
     "original_sequence_position": null,
-    "status": "provisional next candidate; identity and original ordering require verification"
+    "status": "provisional next candidate"
   },
   "source_chat": {
     "title": "Connecting Esoteric Investigations",
@@ -273,9 +273,10 @@
       "dossier": "dossiers/candidates/beverly-s-humphrey.md"
     },
     {
-      "name": "Mel Riley",
+      "name": "Melvin C. Riley",
       "original_sequence_position": null,
-      "status": "previously mentioned lead; identity/sequence not independently confirmed"
+      "status": "identity authenticated; initial documentary investigation complete",
+      "dossier": "dossiers/candidates/melvin-c-riley.md"
     },
     {
       "name": "Bill Ray",
@@ -323,6 +324,19 @@
         "Professional identity confirmed by SAIC resume, 1980 military memo, 1983 DIA survey and 1986 CIA memo. Direct Pat Price records-reanalysis connection; no documented direct GATE school connection."
       ],
       "path": "dossiers/candidates/beverly-s-humphrey.md"
+    },
+    {
+      "id": "C-RILEY",
+      "name": "Melvin C. Riley",
+      "kind": "candidate",
+      "status": "initial documentary investigation complete",
+      "primary_sources_reviewed": true,
+      "original_sequence_position": null,
+      "full_dossier_recovered": false,
+      "notes": [
+        "Signed GRILL FLAME training protocol authenticates name, rank and role. Viewer 011 attribution from participant-derived IRVA guide; individual session scans outstanding."
+      ],
+      "path": "dossiers/candidates/melvin-c-riley.md"
     }
   ]
 }

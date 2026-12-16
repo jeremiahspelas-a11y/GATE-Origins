@@ -20,3 +20,6 @@ See candidate dossier for sources and limits.
 - Dec 1986: evaluation techniques report (H5).
 - Mar 1989: SRI retrospective (H6).
 See C-HUMPHREY source register.
+
+## Checkpoint 005
+Riley: 1969 draft (retrospective); 1978–81 and 1986–90 assignments (participant guide); undated signed GRILL FLAME training protocol.

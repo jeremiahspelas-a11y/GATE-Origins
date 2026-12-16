@@ -7,3 +7,6 @@ Documented participant-reported relationships: Kress–Targ/Puthoff (CIA–SRI p
 
 ## Checkpoint 004
 Humphrey–May (coauthors H3/H5/H6); Humphrey–Puthoff/Targ (1980 briefing H2); Humphrey–DIA/SRI (H3/H4); Humphrey–Price (1986 retrospective records request H4, not contemporaneous work with Price); Humphrey–Mobius Group (H1 resume). No direct school GATE, Gateway, Looking Glass or underground-base link established. See C-HUMPHREY.
+
+## Checkpoint 005
+Riley–GRILL FLAME training NCO documented R1; Atwater and SRI links retrospective R4/R7; no direct GATE school link established.

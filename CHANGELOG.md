@@ -11,3 +11,6 @@ Recovered exact reported 014-F marker, conflicting 014 completion status and pro
 
 ## 2026-12-15 — research-0004
 Authenticated Beverly S. Humphrey's professional identity and completed initial documentary dossier. Reviewed six declassified records and two Rice finding aids. Added Price reanalysis and negative evaluation leads. No original IDs assigned. Updated register, dashboard, handoff and manifest.
+
+## research-0005
+Authenticated Riley via signed protocol; reviewed historical excerpts and retrospective sources; preserved uninspected record leads and updated register.
